@@ -31,8 +31,8 @@ about:
     btnText: "My LinkedIn"
     URL: "https://www.linkedin.com/in/adamwojtas/"
   image:
-    x: "img/who-am-i/aww.png"
-    _2x: "img/who-am-i/aww.png"
+    x: "img/who-am-i/adam_gem3.jpeg"
+    _2x: "img/who-am-i/adam_gem3.jpeg"
 
 # experience
 experience:
