@@ -5,7 +5,7 @@ head:
 showcase:
   enable: true
   title: "Adam Wojtas, Analytics & Program Manager Regional Leader"
-  description: "I lead a high-performing team of Program Managers, Data Scientists, and AI Engineers. We deliver cutting-edge BI, ML, and analytics solutions that harness past, real-time, and predictive data to model project outcomes and drive strategic, data-informed decisions."
+  description: "I lead a high-performing team of Program Managers, Data Scientists, and AI Engineers. We deliver cutting-edge AI, ML, and analytics solutions that harness past, real-time, and predictive data to model project outcomes and drive strategic, data-informed decisions."
   image:
     x: "img/showcase/wh4.png"
     _2x: "img/showcase/wh4.png"
@@ -45,9 +45,13 @@ experience:
     URL: "https://www.linkedin.com/in/adamwojtas/"
 
   items:
-    - title: "Analytics & Program Manager Regional Leader"
+    - title: "Senior Manager, AI, Analytics & Program Management"
       company: "Amazon"
-      duration: "2015 - Current"
+      duration: "2015 - 2026"
+
+    - title: "Senior Manager, AI, Analytics & Program Management"
+      company: "Amazon"
+      duration: "2015 - 2026"
 
     - title: "Transport, Logistics and Supply Chain specialist"
       company: "Various companies"
