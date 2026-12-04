@@ -4,7 +4,7 @@ head:
 # showcase
 showcase:
   enable: true
-  title: "Adam Wojtas, Analytics & Program Manager Regional Leader"
+  title: "Adam Wojtas, AI, Analytics & Program Manager Regional Leader"
   description: "I lead a high-performing team of Program Managers, Data Scientists, and AI Engineers. We deliver cutting-edge AI, ML, and analytics solutions that harness past, real-time, and predictive data to model project outcomes and drive strategic, data-informed decisions."
   image:
     x: "img/showcase/wh4.png"
